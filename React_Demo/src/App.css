@@ -124,7 +124,6 @@
     padding: 6px 12px;
     align-items: center;
     gap: 8px;
-    text-decoration: none;
     transition: box-shadow 0.3s;
 
     &:hover {
@@ -194,13 +193,15 @@
     flex-direction: row;
     justify-content: space-around;
     padding-top: 20px;
-    border-bottom: 1px solid whitesmoke;
     text-decoration: none;
     padding-bottom: 15px;
+    background-color: #30283f;
 }
 
 .navbar-links {
     display: flex;
+    color: inherit;
     gap: 20px;
     text-decoration: none;
+
 }

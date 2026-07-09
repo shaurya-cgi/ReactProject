@@ -110,3 +110,8 @@ code {
   background: var(--code-bg);
 }
 
+a{
+  text-decoration: none;
+  color: whitesmoke;
+}
+
